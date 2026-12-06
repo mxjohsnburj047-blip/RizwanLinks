@@ -1,0 +1,6 @@
+{
+  "name": "RizwanLinks",
+  "description": "RizwanLinks – All My Links in One Place. Find, explore, copy, and scan all personal referral links in one mobile-friendly hub.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
